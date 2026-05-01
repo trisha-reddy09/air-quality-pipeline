@@ -1,0 +1,7 @@
+## May 3 2026
+- Created project folder structure
+- Set up airquality conda environment
+- Created all 5 notebooks
+
+## Next session (Sunday)
+- Write ingestion code in 01_ingestion.ipynb
